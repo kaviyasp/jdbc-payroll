@@ -2,6 +2,12 @@
 
 This project demonstrates JDBC CRUD operations using Maven and MySQL.
 
+> **Note:**  
+> The complete source code for this project is available in the `dev` branch.  
+> The `main` branch contains only project overview and documentation.
+
+---
+
 ## Technologies Used
 Java
 Maven
